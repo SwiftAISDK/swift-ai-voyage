@@ -18,6 +18,7 @@
   ],
   "swift": {
     "sources": [
+      "Sources/SwiftAIVoyage/PublishedModelCapabilities.swift",
       "Sources/SwiftAIVoyage/VoyageModels.swift",
       "Sources/SwiftAIVoyage/VoyageProvider.swift"
     ],

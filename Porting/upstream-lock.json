@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/voyage",
-      "reviewedVersion": "2.0.87",
+      "reviewedVersion": "2.0.90",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.voyage`, `VoyageEmbeddingModel`, `VoyageRerankingModel`, `VoyageProviderOptionSchemaTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.voyage`, `VoyageEmbeddingModel`, `VoyageRerankingModel`, `VoyageProviderOptionSchemaTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-K1dxaTn+Y2Y68GdTdTiCazFirSxqljHG2q6C0c8EXJtFBKskVRznE0cfNSjWlOStif7tgHt/FanvxnkAg3ZGDw==",
-      "sourceRef": "npm:@ai-sdk/voyage@2.0.87",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-U7B10z37PQhbITeZcWhvdA4IfSRyohQ5zg7wKiRJA03R6OrCVGRMP2XDr2/hp3uYn8gYQ49Okonl+57NXWYigg==",
+      "sourceRef": "npm:@ai-sdk/voyage@2.0.90",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "EmbeddingModelV4",
         "ProviderV4",
         "RerankingModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ]
 }
