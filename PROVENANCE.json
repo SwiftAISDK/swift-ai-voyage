@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-voyage",
-  "version": "1.3.0",
-  "releaseID": "weekly-upstream-20261206",
+  "version": "1.3.1",
+  "releaseID": "weekly-upstream-20261213",
   "source": {
-    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
-    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
     "workingTree": false,
-    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
   },
   "dependencies": [
     {
@@ -17,29 +17,29 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261206",
-      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/voyage 2.0.90.",
-      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
+      "id": "weekly-upstream-20261213",
+      "notes": "Refresh the @ai-sdk/voyage request identity to 2.0.94.",
+      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-voyage",
   "upstream": [
     {
       "name": "@ai-sdk/voyage",
-      "reviewedVersion": "2.0.90",
+      "reviewedVersion": "2.0.94",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.voyage`, `VoyageEmbeddingModel`, `VoyageRerankingModel`, `VoyageProviderOptionSchemaTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.voyage`, `VoyageEmbeddingModel`, `VoyageRerankingModel`, `VoyageProviderOptionSchemaTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-U7B10z37PQhbITeZcWhvdA4IfSRyohQ5zg7wKiRJA03R6OrCVGRMP2XDr2/hp3uYn8gYQ49Okonl+57NXWYigg==",
-      "sourceRef": "npm:@ai-sdk/voyage@2.0.90",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-q+Ghn+W1TFUfW0V8aq3kqXoiBdmXvtafIrDD49K8qg9Psj6/dDYpErVzqANXFIjH/l+rFIhe6leYRRDoUDfEhQ==",
+      "sourceRef": "npm:@ai-sdk/voyage@2.0.94",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "EmbeddingModelV4",
         "ProviderV4",
         "RerankingModelV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/voyage request identity to 2.0.94."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -66,7 +66,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-voyage/Sources/SwiftAIVoyage/PublishedModelCapabilities.swift",
-      "sha256": "3200797e00d2d033de2b3580a0cc7ef9a703b7ebf9f2708d233178e1296ad427"
+      "sha256": "6f4fdb6f50c0ec2c617aef3ca5ce73f9a5da2c3264ce529d6512211e51638b5f"
     },
     {
       "canonicalPath": "Packages/swift-ai-voyage/Sources/SwiftAIVoyage/VoyageModels.swift",
@@ -74,7 +74,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-voyage/Sources/SwiftAIVoyage/VoyageProvider.swift",
-      "sha256": "c85e084637b3d35c6593bc814b8057408c4f3c64b987634ce6e6cbae13e7d80e"
+      "sha256": "7183f1a3ee9cf016e8e0566ffc6268de9d7406968194fed55b5c9201b3318fe1"
     },
     {
       "canonicalPath": "Packages/swift-ai-voyage/Tests/SwiftAIVoyageTests/FixtureDownloadTransport.swift",
@@ -94,11 +94,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-voyage/Tests/SwiftAIVoyageTests/VoyageStreamingAndOptionsTests.swift",
-      "sha256": "d88dfee26c20668e60141e9bf183604bb304c65d4fb6739d70fe5935c56c2548"
+      "sha256": "2aa517384b4454f2ff3c659a9f68562aa1f7f95ae013d81ebb8fc94aa936bb7c"
     },
     {
       "canonicalPath": "Packages/swift-ai-voyage/Tests/SwiftAIVoyageTests/VoyageUpstreamParityTests.swift",
-      "sha256": "006f751bf05761dcc8937ddc298f49f1b850dd80dd8ff9f4e2b4dfaafaebd157"
+      "sha256": "f3da217772254e2563b8f375de8115b7f84e566a41f24af64b36f386be36ee43"
     },
     {
       "canonicalPath": "Packages/swift-ai-voyage/Tests/SwiftAIVoyageTests/Weekly20261101CredentialsTests.swift",
